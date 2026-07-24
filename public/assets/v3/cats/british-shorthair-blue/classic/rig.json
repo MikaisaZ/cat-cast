@@ -1,0 +1,42 @@
+{
+  "displaySize": 315,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-ready-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/ready.webp",
+      "pivotX": 0.59375,
+      "pivotY": 0.503906
+    },
+    "cast": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-cast-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/cast.webp",
+      "pivotX": 0.542969,
+      "pivotY": 0.464844
+    },
+    "reel": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-reel-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/reel.webp",
+      "pivotX": 0.414062,
+      "pivotY": 0.505859
+    },
+    "strain": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-strain-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/strain.webp",
+      "pivotX": 0.519531,
+      "pivotY": 0.402344
+    },
+    "miss": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-miss-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/miss.webp",
+      "pivotX": 0.496094,
+      "pivotY": 0.4375
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-british-shorthair-blue-classic-celebrate-v3",
+      "assetPath": "assets/v3/cats/british-shorthair-blue/classic/celebrate.webp",
+      "pivotX": 0.443359,
+      "pivotY": 0.441406
+    }
+  }
+}

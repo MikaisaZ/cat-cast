@@ -1,0 +1,42 @@
+{
+  "displaySize": 190,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-abyssinian-river-scout-ready-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/ready.webp",
+      "pivotX": 0.722656,
+      "pivotY": 0.634766
+    },
+    "cast": {
+      "textureKey": "cat-operator-abyssinian-river-scout-cast-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/cast.webp",
+      "pivotX": 0.789062,
+      "pivotY": 0.634766
+    },
+    "reel": {
+      "textureKey": "cat-operator-abyssinian-river-scout-reel-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/reel.webp",
+      "pivotX": 0.576172,
+      "pivotY": 0.605469
+    },
+    "strain": {
+      "textureKey": "cat-operator-abyssinian-river-scout-strain-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/strain.webp",
+      "pivotX": 0.695312,
+      "pivotY": 0.507812
+    },
+    "miss": {
+      "textureKey": "cat-operator-abyssinian-river-scout-miss-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/miss.webp",
+      "pivotX": 0.666016,
+      "pivotY": 0.544922
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-abyssinian-river-scout-celebrate-v4",
+      "assetPath": "assets/v4/cats/abyssinian/river-scout/celebrate.webp",
+      "pivotX": 0.529297,
+      "pivotY": 0.5625
+    }
+  }
+}

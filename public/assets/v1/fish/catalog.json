@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "v1",
+  "canvas": { "width": 384, "height": 192, "facing": "right" },
+  "fish": [
+    {
+      "id": "blue",
+      "displayName": "蓝鳍鱼",
+      "value": 10,
+      "speedClass": "normal",
+      "gameAsset": "assets/v1/fish/blue-fish/fish-blue-fish-game-v1.webp"
+    },
+    {
+      "id": "fast",
+      "displayName": "赤梭鱼",
+      "value": 30,
+      "speedClass": "fast",
+      "gameAsset": "assets/v1/fish/fast-fish/fish-fast-fish-game-v1.webp"
+    },
+    {
+      "id": "golden",
+      "displayName": "金冠鱼",
+      "value": 100,
+      "speedClass": "slow",
+      "gameAsset": "assets/v1/fish/golden-fish/fish-golden-fish-game-v1.webp"
+    }
+  ]
+}

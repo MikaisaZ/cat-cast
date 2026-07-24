@@ -1,0 +1,42 @@
+{
+  "displaySize": 239,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-ready-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/ready.webp",
+      "pivotX": 0.548828,
+      "pivotY": 0.585938
+    },
+    "cast": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-cast-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/cast.webp",
+      "pivotX": 0.753906,
+      "pivotY": 0.603516
+    },
+    "reel": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-reel-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/reel.webp",
+      "pivotX": 0.505859,
+      "pivotY": 0.582031
+    },
+    "strain": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-strain-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/strain.webp",
+      "pivotX": 0.681641,
+      "pivotY": 0.460938
+    },
+    "miss": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-miss-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/miss.webp",
+      "pivotX": 0.546875,
+      "pivotY": 0.476562
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-abyssinian-coral-dream-celebrate-v3",
+      "assetPath": "assets/v3/cats/abyssinian/coral-dream/celebrate.webp",
+      "pivotX": 0.417969,
+      "pivotY": 0.488281
+    }
+  }
+}

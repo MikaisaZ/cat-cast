@@ -1,0 +1,42 @@
+{
+  "displaySize": 185,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-ragdoll-classic-ready-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/ready.webp",
+      "pivotX": 0.748047,
+      "pivotY": 0.677734
+    },
+    "cast": {
+      "textureKey": "cat-operator-ragdoll-classic-cast-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/cast.webp",
+      "pivotX": 0.773438,
+      "pivotY": 0.677734
+    },
+    "reel": {
+      "textureKey": "cat-operator-ragdoll-classic-reel-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/reel.webp",
+      "pivotX": 0.628906,
+      "pivotY": 0.681641
+    },
+    "strain": {
+      "textureKey": "cat-operator-ragdoll-classic-strain-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/strain.webp",
+      "pivotX": 0.773438,
+      "pivotY": 0.539062
+    },
+    "miss": {
+      "textureKey": "cat-operator-ragdoll-classic-miss-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/miss.webp",
+      "pivotX": 0.769531,
+      "pivotY": 0.583984
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-ragdoll-classic-celebrate-v4",
+      "assetPath": "assets/v4/cats/ragdoll/classic/celebrate.webp",
+      "pivotX": 0.658203,
+      "pivotY": 0.583984
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "v1",
+  "canvas": {
+    "width": 1024,
+    "height": 1024,
+    "feetBaselineY": 940,
+    "anchor": { "x": 0.5, "y": 0.91796875 }
+  },
+  "cats": [
+    {
+      "id": "mikan",
+      "displayName": "蜜柑",
+      "breed": "橘猫",
+      "bodyType": "balanced",
+      "abilityTheme": "starter",
+      "gameAsset": "assets/v1/cats/mikan/cat-mikan-game-v1.webp"
+    },
+    {
+      "id": "abyssinian",
+      "displayName": "阿比",
+      "breed": "阿比西尼亚猫",
+      "bodyType": "slender",
+      "abilityTheme": "reel-speed",
+      "gameAsset": "assets/v1/cats/abyssinian/cat-abyssinian-game-v1.webp"
+    },
+    {
+      "id": "american-shorthair",
+      "displayName": "银浪",
+      "breed": "美国短毛猫",
+      "bodyType": "sturdy",
+      "abilityTheme": "combo-window",
+      "gameAsset": "assets/v1/cats/american-shorthair/cat-american-shorthair-game-v1.webp"
+    },
+    {
+      "id": "british-shorthair-blue",
+      "displayName": "时芽",
+      "breed": "英国短毛猫（蓝）",
+      "bodyType": "round",
+      "abilityTheme": "time-refresh",
+      "gameAsset": "assets/v1/cats/british-shorthair-blue/cat-british-shorthair-blue-game-v1.webp"
+    },
+    {
+      "id": "british-shorthair-golden",
+      "displayName": "金栗",
+      "breed": "英国短毛猫（金渐层）",
+      "bodyType": "round",
+      "abilityTheme": "coin-multiplier",
+      "gameAsset": "assets/v1/cats/british-shorthair-golden/cat-british-shorthair-golden-game-v1.webp"
+    },
+    {
+      "id": "lihua",
+      "displayName": "山纹",
+      "breed": "中华狸花猫",
+      "bodyType": "athletic",
+      "abilityTheme": "rare-fish-luck",
+      "gameAsset": "assets/v1/cats/lihua/cat-lihua-game-v1.webp"
+    },
+    {
+      "id": "ragdoll",
+      "displayName": "云团",
+      "breed": "布偶猫",
+      "bodyType": "fluffy",
+      "abilityTheme": "net-radius",
+      "gameAsset": "assets/v1/cats/ragdoll/cat-ragdoll-game-v1.webp"
+    },
+    {
+      "id": "siamese",
+      "displayName": "暹夜",
+      "breed": "暹罗猫",
+      "bodyType": "slender",
+      "abilityTheme": "aim-control",
+      "gameAsset": "assets/v1/cats/siamese/cat-siamese-game-v1.webp"
+    },
+    {
+      "id": "maine-coon",
+      "displayName": "松塔",
+      "breed": "缅因猫",
+      "bodyType": "large-fluffy",
+      "abilityTheme": "reel-power",
+      "gameAsset": "assets/v1/cats/maine-coon/cat-maine-coon-game-v1.webp"
+    },
+    {
+      "id": "calico",
+      "displayName": "花火",
+      "breed": "三花猫",
+      "bodyType": "balanced",
+      "abilityTheme": "lucky-double",
+      "gameAsset": "assets/v1/cats/calico/cat-calico-game-v1.webp"
+    }
+  ]
+}

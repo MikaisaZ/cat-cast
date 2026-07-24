@@ -1,0 +1,42 @@
+{
+  "displaySize": 186,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-maine-coon-classic-ready-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/ready.webp",
+      "pivotX": 0.810547,
+      "pivotY": 0.658203
+    },
+    "cast": {
+      "textureKey": "cat-operator-maine-coon-classic-cast-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/cast.webp",
+      "pivotX": 0.769531,
+      "pivotY": 0.65625
+    },
+    "reel": {
+      "textureKey": "cat-operator-maine-coon-classic-reel-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/reel.webp",
+      "pivotX": 0.597656,
+      "pivotY": 0.664062
+    },
+    "strain": {
+      "textureKey": "cat-operator-maine-coon-classic-strain-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/strain.webp",
+      "pivotX": 0.740234,
+      "pivotY": 0.515625
+    },
+    "miss": {
+      "textureKey": "cat-operator-maine-coon-classic-miss-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/miss.webp",
+      "pivotX": 0.6875,
+      "pivotY": 0.548828
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-maine-coon-classic-celebrate-v4",
+      "assetPath": "assets/v4/cats/maine-coon/classic/celebrate.webp",
+      "pivotX": 0.613281,
+      "pivotY": 0.53125
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "displaySize": 211,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-ready-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/ready.webp",
+      "pivotX": 0.806641,
+      "pivotY": 0.652344
+    },
+    "cast": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-cast-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/cast.webp",
+      "pivotX": 0.601562,
+      "pivotY": 0.626953
+    },
+    "reel": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-reel-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/reel.webp",
+      "pivotX": 0.509766,
+      "pivotY": 0.626953
+    },
+    "strain": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-strain-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/strain.webp",
+      "pivotX": 0.845703,
+      "pivotY": 0.513672
+    },
+    "miss": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-miss-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/miss.webp",
+      "pivotX": 0.634766,
+      "pivotY": 0.523438
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-abyssinian-moonlight-tide-celebrate-v4",
+      "assetPath": "assets/v4/cats/abyssinian/moonlight-tide/celebrate.webp",
+      "pivotX": 0.509766,
+      "pivotY": 0.523438
+    }
+  }
+}

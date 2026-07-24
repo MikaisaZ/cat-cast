@@ -1,0 +1,42 @@
+{
+  "displaySize": 315,
+  "embeddedControls": true,
+  "poses": {
+    "ready": {
+      "textureKey": "cat-operator-american-shorthair-classic-ready-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/ready.webp",
+      "pivotX": 0.630859,
+      "pivotY": 0.513672
+    },
+    "cast": {
+      "textureKey": "cat-operator-american-shorthair-classic-cast-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/cast.webp",
+      "pivotX": 0.595703,
+      "pivotY": 0.503906
+    },
+    "reel": {
+      "textureKey": "cat-operator-american-shorthair-classic-reel-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/reel.webp",
+      "pivotX": 0.398438,
+      "pivotY": 0.541016
+    },
+    "strain": {
+      "textureKey": "cat-operator-american-shorthair-classic-strain-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/strain.webp",
+      "pivotX": 0.470703,
+      "pivotY": 0.429688
+    },
+    "miss": {
+      "textureKey": "cat-operator-american-shorthair-classic-miss-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/miss.webp",
+      "pivotX": 0.513672,
+      "pivotY": 0.451172
+    },
+    "celebrate": {
+      "textureKey": "cat-operator-american-shorthair-classic-celebrate-v3",
+      "assetPath": "assets/v3/cats/american-shorthair/classic/celebrate.webp",
+      "pivotX": 0.40625,
+      "pivotY": 0.482422
+    }
+  }
+}
